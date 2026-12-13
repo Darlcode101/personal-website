@@ -1,0 +1,31 @@
+{
+  "size": 1024,
+  "pad": 256,
+  "fade": 200,
+  "low": 4300.0,
+  "padded": 1536,
+  "base": 3900,
+  "unit": 0.25,
+  "metresPerPixel": 38.723,
+  "min": 3961.5,
+  "max": 8552.0,
+  "sun": {
+    "azimuth": 232.0,
+    "elevation": 13.0
+  },
+  "landmarks": {
+    "k2": [
+      522,
+      432
+    ],
+    "broadPeak": [
+      650.7,
+      635.1
+    ],
+    "concordia": [
+      524.1,
+      826.4
+    ]
+  },
+  "source": "AWS Terrain Tiles (Mapzen/Tilezen), zoom 12"
+}

@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Darlington</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Alexander Darlington</title>
+  <meta name="description" content="Alexander Darlington — second-year Computer Science student at Lancaster University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=32">
 </head>
 <body>
 
+  <div class="grain" aria-hidden="true"></div>
+
   <header class="nav">
-    <div class="nav-name">Alex Darlington</div>
+    <a href="#top" class="nav-name">Alexander Darlington</a>
     <nav>
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#hobbies">Hobbies</a>
       <a href="#skills">Skills</a>
@@ -20,151 +27,277 @@
     </nav>
   </header>
 
-  <section class="hero" id="hero">
-    <img class="hero-banner" src="assets/images/hero.jpg" alt="Mountain ridge banner" onerror="this.classList.add('placeholder')">
-    <div class="hero-overlay"></div>
-    <div class="hero-text">
-      <img class="hero-avatar" src="assets/images/about.jpg" alt="Alex Darlington" onerror="this.classList.add('placeholder')">
-      <h1>Hi, I'm Alex.</h1>
+  <section class="scene" id="top" aria-label="Introduction">
+    <div class="sky" aria-hidden="true"></div>
+    <!-- The real K2 massif in 3D (js/terrain.js). Scroll flies the camera
+         up the Godwin-Austen glacier and past the mountain. -->
+    <canvas class="terrain" aria-hidden="true"></canvas>
+    <div class="scene-shade" aria-hidden="true"></div>
+
+    <div class="scene-title">
+      <p class="eyebrow">Lancaster, UK</p>
+      <h1>Hi, I'm <em>Alexander.</em></h1>
       <p class="tagline">Second-year Computer Science student at Lancaster University (1:1).</p>
-      <a href="#projects" class="btn">See my work</a>
     </div>
+
+    <a href="#about" class="scroll-cue">Scroll <span aria-hidden="true">&darr;</span></a>
   </section>
 
-  <section class="about" id="about">
-    <div class="about-text">
-      <h2>About</h2>
-      <p>
-        I'm a second-year Computer Science student at Lancaster University. I work as a
-        Teaching Assistant for Computer and Systems Architecture, and as a Quantitative
-        Developer at the Ghosal Investment Fund.
-      </p>
-      <p>
-        Outside of school, I am passionate about all things data science, sport, and finance.
-      </p>
-      <p>
-        In my free time I enjoy mountaineering and trail running.
-      </p>
-      <p>
-        Native French and English, German (B1).
-      </p>
-      <p>
-        I'm looking for internships and opportunities in software engineering, data science,
-        or quantitative development.
-      </p>
-    </div>
-  </section>
+  <main>
 
-  <section class="projects" id="projects">
-    <h2>Projects</h2>
-    <div class="project-grid">
-
-      <article class="project-card">
-        <h3>Run Predictor</h3>
-        <p>ML pipeline predicting 5K race times from 7,000+ historical races.</p>
-        <p>Compared Linear Regression and XGBoost against a Riegel baseline — XGBoost cut MAE by 17%.</p>
-        <a href="https://github.com/Darlcode101/runTime-prediction" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-      <article class="project-card">
-        <h3>Java Route Planner</h3>
-        <p>Route-planning app for any metro system using Dijkstra's algorithm and CSV station data, with shortest-time and fewest-line-change routing via a Swing interface.</p>
-        <a href="https://github.com/Darlcode101/Metrolink" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-      <article class="project-card">
-        <h3>YuDuino</h3>
-        <p>Transaction approver hidden inside a computer mouse, built on an Arduino UNO Q with a YubiKey.</p>
-        <p>Checks it's really you at the mouse and that you aren't under duress, using on-device anomaly detection. 2nd place at DurHack 2026, hardware track.</p>
-        <a href="https://github.com/Darlcode101/Durhack-" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-      <article class="project-card">
-        <h3>Premier Analytics</h3>
-        <p>Multi-agent AI production team for live football commentary: suggests what to say next and fact-checks the commentator against match data in real time.</p>
-        <p>Built for the Microsoft &times; Premier League hackathon (Best Multi-Agent System category).</p>
-        <a href="https://github.com/Darlcode101/premier-analytics" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-      <article class="project-card">
-        <h3>Free Food Finder</h3>
-        <p>Scrapes Lancaster University, LUSU and local venue event listings and flags the ones with free food.</p>
-        <p>Rule-based classifier with a "probably has food" tier, re-scraped every 6 hours with GitHub Actions and served as a live site.</p>
-        <a href="https://github.com/Darlcode101/free-food-finder" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-      <article class="project-card">
-        <h3>Reaction Lab</h3>
-        <p>Go/no-go reaction time tests (shape, shape + colour, focus) as a static site.</p>
-        <p>Each run records response times and exports them to CSV.</p>
-        <a href="https://github.com/Darlcode101/reaction-test" target="_blank" rel="noopener" class="project-link">View project &rarr;</a>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="hobbies" id="hobbies">
-    <h2>Hobbies</h2>
-    <div class="hobby-grid">
-      <div class="hobby-photo">
-        <img src="assets/images/ski-touring.jpg" alt="Ski touring in the mountains" onerror="this.classList.add('placeholder')">
+    <section class="about" id="about">
+      <figure class="portrait">
+        <img src="assets/images/about.jpg" alt="Alexander Darlington">
+      </figure>
+      <div class="about-text">
+        <p class="label">01</p>
+        <h2>About</h2>
+        <ul class="about-list">
+          <li>Second-year Computer Science at Lancaster University (1:1)</li>
+          <li>Incoming Software Engineering Intern at BNY</li>
+          <li>Teaching Assistant, Computer and Systems Architecture</li>
+          <li>Quantitative Developer, Ghosal Investment Fund</li>
+          <li>Native French and English, German (B1)</li>
+          <li>Enjoy anything sport, finance and data science</li>
+        </ul>
       </div>
-      <div class="hobby-photo">
-        <img src="assets/images/trail-running.jpg" alt="Trail running in the mountains" onerror="this.classList.add('placeholder')">
+    </section>
+
+    <section class="experience" id="experience">
+      <p class="label">02</p>
+      <h2>Experience</h2>
+      <p class="route-note">The route so far, up K2&rsquo;s Abruzzi Spur. Newest at the top.</p>
+      <div class="route-wrap">
+      <ol class="route">
+        <li class="camp is-summit" data-camp="summit">
+          <p class="camp-alt"><span class="camp-name">Summit</span> <span class="camp-height">8,611&nbsp;m</span></p>
+          <div class="camp-mark" aria-hidden="true"><span class="camp-line"></span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19"/><path d="M15 29V11"/><path d="M15 12h11l-3 4 3 4H15"/></svg></div>
+          <div class="camp-body">
+            <div class="camp-head">
+              <span class="org-logo is-wide" aria-hidden="true"><img src="assets/logos/bny.svg" alt="" width="56" height="56"></span>
+              <div>
+                <h3>Software Engineering Intern</h3>
+                <p class="camp-org">BNY</p>
+              </div>
+            </div>
+            <p class="camp-when">Incoming</p>
+          </div>
+        </li>
+        <li class="camp is-current" data-camp="c2">
+          <p class="camp-alt"><span class="camp-name">Camp II</span> <span class="camp-height">6,700&nbsp;m</span></p>
+          <div class="camp-mark" aria-hidden="true"><span class="camp-line"></span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19"/><path d="M20 11.5 29 27H11Z"/><path d="M20 27v-6"/></svg></div>
+          <div class="camp-body">
+            <div class="camp-head">
+              <span class="org-logo" aria-hidden="true"><img src="assets/logos/lancaster.svg" alt="" width="56" height="56"></span>
+              <div>
+                <h3>Teaching Assistant</h3>
+                <p class="camp-org">Lancaster University &middot; Computer and Systems Architecture</p>
+              </div>
+            </div>
+            <p class="camp-when"><time datetime="2026-10">Oct 2026</time> &ndash; Present <span data-start="2026-10">&middot; 3 mos</span></p>
+            <p class="camp-where">Lancaster, England</p>
+          </div>
+        </li>
+        <li class="camp is-current" data-camp="c1">
+          <p class="camp-alt"><span class="camp-name">Camp I</span> <span class="camp-height">6,050&nbsp;m</span></p>
+          <div class="camp-mark" aria-hidden="true"><span class="camp-line"></span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19"/><path d="M20 11.5 29 27H11Z"/><path d="M20 27v-6"/></svg></div>
+          <div class="camp-body">
+            <div class="camp-head">
+              <span class="org-logo is-full" aria-hidden="true"><img src="assets/logos/ghosal.png" alt="" width="56" height="56"></span>
+              <div>
+                <h3>Quantitative Developer</h3>
+                <p class="camp-org">Ghosal Investment Fund</p>
+              </div>
+            </div>
+            <p class="camp-when"><time datetime="2025-10">Oct 2025</time> &ndash; Present <span data-start="2025-10">&middot; 1 yr 3 mos</span></p>
+            <p class="camp-where">Lancaster, England</p>
+            <ul>
+              <li>Part of the dev team that built the fund&rsquo;s backtesting engine.</li>
+              <li>Building the fund&rsquo;s Strategy Lab: a no-code, Scratch-style block editor where members build and backtest strategies, running on AWS.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="camp is-base" data-camp="bc">
+          <p class="camp-alt"><span class="camp-name">Base camp</span> <span class="camp-height">5,000&nbsp;m</span></p>
+          <div class="camp-mark" aria-hidden="true"><span class="camp-line"></span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19"/><path d="M20 12.5 28 25H12Z"/><path d="M9 28h22"/></svg></div>
+          <div class="camp-body">
+            <div class="camp-head">
+              <span class="org-logo" aria-hidden="true"><img src="assets/logos/lancaster.svg" alt="" width="56" height="56"></span>
+              <div>
+                <h3>BSc (Hons) Computer Science</h3>
+                <p class="camp-org">Lancaster University</p>
+              </div>
+            </div>
+            <p class="camp-when"><time datetime="2025-10">Oct 2025</time> &ndash; <time datetime="2028-06">Jun 2028</time> (expected)</p>
+            <p class="camp-where">Lancaster, England</p>
+            <ul>
+              <li>Year one: 1st class.</li>
+              <li>Modules include Advanced Data Structures and Algorithms, Operating Systems, OOP, Probability and Statistics, and AI.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="camp" data-camp="approach">
+          <p class="camp-alt"><span class="camp-name">Approach</span> <span class="camp-height">Concordia, 4,600&nbsp;m</span></p>
+          <div class="camp-mark" aria-hidden="true"><span class="camp-line"></span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19"/><path d="M11 27l6-7 4 3 7-10"/></svg></div>
+          <div class="camp-body">
+            <div class="camp-head">
+              <span class="org-logo" aria-hidden="true"><img src="assets/logos/swiss-armed-forces.svg" alt="" width="56" height="56"></span>
+              <div>
+                <h3>Rescue Soldier</h3>
+                <p class="camp-org">Swiss Armed Forces &middot; Military service</p>
+              </div>
+            </div>
+            <p class="camp-when"><time datetime="2024-07">Jul 2024</time> &ndash; <time datetime="2025-04">Apr 2025</time> <span data-start="2024-07" data-end="2025-04">&middot; 10 mos</span></p>
+            <p class="camp-where">Bremgarten, Switzerland</p>
+            <ul>
+              <li>Secured perimeters and high-risk zones during major events, including the World Economic Forum.</li>
+              <li>Conducted rescue operations during multi-day deployments, supporting casualty extraction and safe evacuation.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+      <div class="route-map">
+        <!-- k2-profile:start (generated by tools/gen_profile.py; don't edit by hand) -->
+        <svg class="k2-profile" viewBox="0 0 400 440" aria-hidden="true">
+          <defs><linearGradient id="k2-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9a95b" stop-opacity="0.16"/><stop offset="1" stop-color="#e9a95b" stop-opacity="0"/></linearGradient></defs>
+          <path class="k2-body" d="M0,440 L0.0,357.9 2.8,357.8 5.6,357.6 8.5,357.4 11.3,357.2 14.1,357.0 16.9,356.7 19.7,356.3 22.5,355.8 25.4,355.1 28.2,354.0 31.0,352.2 33.8,349.5 36.6,346.2 39.4,342.9 42.3,339.2 45.1,335.0 47.9,329.9 50.7,323.6 53.5,316.1 56.3,307.5 59.2,299.2 62.0,292.6 64.8,287.6 67.6,282.9 70.4,277.3 73.2,270.1 76.1,261.5 78.9,252.5 81.7,244.0 84.5,236.1 87.3,228.8 90.1,221.7 93.0,214.5 95.8,207.4 98.6,200.5 101.4,193.7 104.2,186.8 107.0,179.5 109.9,172.2 112.7,164.9 115.5,157.7 118.3,151.0 121.1,144.2 123.9,137.5 126.8,131.1 129.6,125.3 132.4,119.8 135.2,114.5 138.0,109.2 140.8,103.6 143.7,97.7 146.5,92.0 149.3,86.6 152.1,81.5 154.9,76.1 157.7,70.4 160.6,63.9 163.4,57.5 166.2,51.5 169.0,45.8 171.8,40.4 174.6,35.3 177.5,30.8 180.3,27.0 183.1,24.4 185.9,24.0 188.7,26.2 191.5,30.7 194.4,35.1 197.2,38.1 200.0,39.9 202.8,43.4 205.6,51.0 208.5,67.6 211.3,88.0 214.1,107.8 216.9,115.3 219.7,118.0 222.5,119.5 225.4,123.7 228.2,130.2 231.0,138.0 233.8,145.8 236.6,152.7 239.4,158.8 242.3,164.9 245.1,172.6 247.9,181.0 250.7,188.6 253.5,195.0 256.3,200.4 259.2,204.5 262.0,207.2 264.8,209.7 267.6,213.0 270.4,216.8 273.2,220.6 276.1,224.2 278.9,228.4 281.7,233.4 284.5,238.9 287.3,244.9 290.1,251.2 293.0,257.8 295.8,264.6 298.6,271.0 301.4,276.5 304.2,281.3 307.0,285.9 309.9,290.6 312.7,295.5 315.5,300.4 318.3,305.4 321.1,310.9 323.9,316.6 326.8,322.2 329.6,327.3 332.4,331.8 335.2,336.1 338.0,340.5 340.8,344.7 343.7,348.5 346.5,351.8 349.3,355.3 352.1,359.1 354.9,363.3 357.7,367.1 360.6,369.7 363.4,371.3 366.2,371.7 369.0,371.8 371.8,371.8 374.6,371.9 377.5,372.1 380.3,372.3 383.1,372.6 385.9,372.9 388.7,373.2 391.5,373.5 394.4,373.7 397.2,373.8 400.0,373.8 L400,440 Z"/>
+          <polyline class="k2-ridge" points="0.0,357.9 2.8,357.8 5.6,357.6 8.5,357.4 11.3,357.2 14.1,357.0 16.9,356.7 19.7,356.3 22.5,355.8 25.4,355.1 28.2,354.0 31.0,352.2 33.8,349.5 36.6,346.2 39.4,342.9 42.3,339.2 45.1,335.0 47.9,329.9 50.7,323.6 53.5,316.1 56.3,307.5 59.2,299.2 62.0,292.6 64.8,287.6 67.6,282.9 70.4,277.3 73.2,270.1 76.1,261.5 78.9,252.5 81.7,244.0 84.5,236.1 87.3,228.8 90.1,221.7 93.0,214.5 95.8,207.4 98.6,200.5 101.4,193.7 104.2,186.8 107.0,179.5 109.9,172.2 112.7,164.9 115.5,157.7 118.3,151.0 121.1,144.2 123.9,137.5 126.8,131.1 129.6,125.3 132.4,119.8 135.2,114.5 138.0,109.2 140.8,103.6 143.7,97.7 146.5,92.0 149.3,86.6 152.1,81.5 154.9,76.1 157.7,70.4 160.6,63.9 163.4,57.5 166.2,51.5 169.0,45.8 171.8,40.4 174.6,35.3 177.5,30.8 180.3,27.0 183.1,24.4 185.9,24.0 188.7,26.2 191.5,30.7 194.4,35.1 197.2,38.1 200.0,39.9 202.8,43.4 205.6,51.0 208.5,67.6 211.3,88.0 214.1,107.8 216.9,115.3 219.7,118.0 222.5,119.5 225.4,123.7 228.2,130.2 231.0,138.0 233.8,145.8 236.6,152.7 239.4,158.8 242.3,164.9 245.1,172.6 247.9,181.0 250.7,188.6 253.5,195.0 256.3,200.4 259.2,204.5 262.0,207.2 264.8,209.7 267.6,213.0 270.4,216.8 273.2,220.6 276.1,224.2 278.9,228.4 281.7,233.4 284.5,238.9 287.3,244.9 290.1,251.2 293.0,257.8 295.8,264.6 298.6,271.0 301.4,276.5 304.2,281.3 307.0,285.9 309.9,290.6 312.7,295.5 315.5,300.4 318.3,305.4 321.1,310.9 323.9,316.6 326.8,322.2 329.6,327.3 332.4,331.8 335.2,336.1 338.0,340.5 340.8,344.7 343.7,348.5 346.5,351.8 349.3,355.3 352.1,359.1 354.9,363.3 357.7,367.1 360.6,369.7 363.4,371.3 366.2,371.7 369.0,371.8 371.8,371.8 374.6,371.9 377.5,372.1 380.3,372.3 383.1,372.6 385.9,372.9 388.7,373.2 391.5,373.5 394.4,373.7 397.2,373.8 400.0,373.8"/>
+          <polyline class="k2-route is-climbed" points="400.0,373.8 397.2,373.8 394.4,373.7 391.5,373.5 388.7,373.2 385.9,372.9 383.1,372.6 380.3,372.3 377.5,372.1 374.6,371.9 371.8,371.8 369.0,371.8 366.2,371.7 363.4,371.3 360.6,369.7 357.7,367.1 354.9,363.3 352.1,359.1 349.3,355.3 346.5,351.8 343.7,348.5 340.8,344.7 338.0,340.5 335.2,336.1 332.4,331.8 329.6,327.3 326.8,322.2 323.9,316.6 321.1,310.9 318.3,305.4 315.5,300.4 312.7,295.5 309.9,290.6 307.0,285.9 304.2,281.3 301.4,276.5 298.6,271.0 295.8,264.6 293.0,257.8 290.1,251.2 287.3,244.9 284.5,238.9 281.7,233.4 278.9,228.4 276.1,224.2 273.2,220.6 270.4,216.8"/>
+          <polyline class="k2-route is-ahead" points="270.4,216.8 267.6,213.0 264.8,209.7 262.0,207.2 259.2,204.5 256.3,200.4 253.5,195.0 250.7,188.6 247.9,181.0 245.1,172.6 242.3,164.9 239.4,158.8 236.6,152.7 233.8,145.8 231.0,138.0 228.2,130.2 225.4,123.7 222.5,119.5 219.7,118.0 216.9,115.3 214.1,107.8 211.3,88.0 208.5,67.6 205.6,51.0 202.8,43.4 200.0,39.9 197.2,38.1 194.4,35.1 191.5,30.7 188.7,26.2 185.9,24.0"/>
+          <g class="k2-camp" data-camp="summit" transform="translate(185.9 24.0)"><circle r="4.5"/><text x="-12" y="4" text-anchor="end">Summit</text></g>
+          <g class="k2-camp" data-camp="c2" transform="translate(270.4 216.8)"><circle r="4.5"/><text x="-12" y="4" text-anchor="end">C2</text></g>
+          <g class="k2-camp" data-camp="c1" transform="translate(304.2 281.3)"><circle r="4.5"/><text x="-12" y="4" text-anchor="end">C1</text></g>
+          <g class="k2-camp" data-camp="bc" transform="translate(360.6 369.7)"><circle r="4.5"/><text x="-12" y="4" text-anchor="end">BC</text></g>
+          <g class="k2-camp" data-camp="approach" transform="translate(400.0 373.8)"><circle r="4.5"/></g>
+          <circle class="k2-climber" r="7"/>
+        </svg>
+        <!-- k2-profile:end -->
       </div>
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <section class="skills-hackathons">
-    <div id="skills">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>Java</li>
-        <li>Python</li>
-        <li>C</li>
-        <li>C++</li>
-        <li>SQL</li>
-        <li>NumPy</li>
-        <li>pandas</li>
-        <li>scikit-learn</li>
-        <li>XGBoost</li>
-        <li>matplotlib</li>
-        <li>MySQL</li>
-        <li>Parquet</li>
-        <li>AWS</li>
-        <li>Git</li>
-        <li>Linux</li>
-        <li>Firebase</li>
-      </ul>
-    </div>
+    <section class="projects" id="projects">
+      <p class="label">03</p>
+      <h2>Projects</h2>
+      <ol class="project-list">
 
-    <div id="hackathons">
-      <h2>Hackathons</h2>
-      <ul class="hackathon-list">
-        <li>DurHack &mdash; 2nd place, hardware track</li>
-        <li>Battlecode &mdash; peak 56/800+ teams</li>
-        <li>UBS Hackathon &mdash; 3rd overall, category winner</li>
-        <li>Geneva AI Weeks &mdash; 3rd overall, invited to 4YFN at MWC</li>
-        <li>DARE Innovation Labs</li>
-      </ul>
-    </div>
-  </section>
+        <li class="project">
+          <span class="project-index">01</span>
+          <div class="project-head">
+            <h3>YuDuino</h3>
+            <p class="project-meta">DurHack 2026 &middot; 2nd place, hardware track</p>
+          </div>
+          <div class="project-body">
+            <p>Transaction approver hidden inside a computer mouse, built on an Arduino UNO Q with a YubiKey.</p>
+            <p>Checks it's really you at the mouse and that you aren't under duress, using on-device anomaly detection.</p>
+            <a href="https://github.com/Darlcode101/Durhack-" target="_blank" rel="noopener" class="project-link">View on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </li>
 
-  <section class="contact" id="contact">
-    <h2>Get in touch</h2>
-    <div class="contact-links">
-      <a href="mailto:a.darlington3@lancaster.ac.uk">Email</a>
-      <a href="https://github.com/Darlcode101" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/alexander-darlington/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </section>
+        <li class="project">
+          <span class="project-index">02</span>
+          <div class="project-head">
+            <h3>Java Route Planner</h3>
+            <p class="project-meta">Java &middot; Swing &middot; Dijkstra</p>
+          </div>
+          <div class="project-body">
+            <p>Route-planning app for any metro system using Dijkstra's algorithm and CSV station data, with shortest-time and fewest-line-change routing via a Swing interface.</p>
+            <a href="https://github.com/Darlcode101/Metrolink" target="_blank" rel="noopener" class="project-link">View on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </li>
+
+        <li class="project">
+          <span class="project-index">03</span>
+          <div class="project-head">
+            <h3>Premier Analytics</h3>
+            <p class="project-meta">Python &middot; TypeScript &middot; Azure</p>
+          </div>
+          <div class="project-body">
+            <p>Multi-agent AI production team for live football commentary: suggests what to say next and fact-checks the commentator against match data in real time.</p>
+            <p>Built for the Microsoft &times; Premier League hackathon (Best Multi-Agent System category).</p>
+            <a href="https://github.com/Darlcode101/premier-analytics" target="_blank" rel="noopener" class="project-link">View on GitHub <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </li>
+
+        <li class="project">
+          <span class="project-index">04</span>
+          <div class="project-head">
+            <h3>Battlecode</h3>
+            <p class="project-meta">Team bot-programming competition</p>
+          </div>
+          <div class="project-body">
+            <p>Wrote autonomous bots as a team to compete against other teams' bots.</p>
+            <p>Peak 56/800+ teams.</p>
+            <span class="project-link is-private">Code private</span>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+
+    <section class="hobbies" id="hobbies">
+      <p class="label">04</p>
+      <h2>Hobbies</h2>
+      <div class="hobby-grid">
+        <figure class="hobby-photo" data-speed="-40">
+          <img src="assets/images/hero.jpg" alt="Mountaineering on a rocky summit ridge" style="object-position: 68% 50%" loading="lazy">
+        </figure>
+        <figure class="hobby-photo" data-speed="30">
+          <img src="assets/images/ski-touring.jpg" alt="Ski touring in the mountains" style="object-position: 33% 60%" loading="lazy">
+        </figure>
+        <figure class="hobby-photo" data-speed="-20">
+          <img src="assets/images/trail-running.jpg" alt="Trail running in the mountains" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="skills-hackathons">
+      <div id="skills">
+        <p class="label">05</p>
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li><span>Languages</span> Java, Python, C, C++, SQL</li>
+          <li><span>Data &amp; ML</span> NumPy, pandas, scikit-learn, XGBoost, matplotlib</li>
+          <li><span>Data &amp; cloud</span> MySQL, Parquet, AWS, Firebase</li>
+          <li><span>Tools</span> Git, Linux</li>
+        </ul>
+      </div>
+
+      <div id="hackathons">
+        <p class="label">06</p>
+        <h2>Hackathons</h2>
+        <ul class="hackathon-list">
+          <li><span>DurHack</span> 2nd place, hardware track</li>
+          <li><span>Battlecode</span> peak 56/800+ teams</li>
+          <li><span>UBS Hackathon</span> 3rd overall, category winner</li>
+          <li><span>Swiss AI Weeks &ndash; Geneva Hackathon</span> 3rd overall, invited to 4YFN at MWC</li>
+          <li><span>DARE Innovation Labs</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="label">07</p>
+      <h2>Get in touch</h2>
+      <div class="contact-links">
+        <a href="mailto:a.darlington3@lancaster.ac.uk">Email</a>
+        <a href="https://github.com/Darlcode101" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/alexander-darlington/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
 
   <footer>
-    <p>&copy; 2026 Alex Darlington</p>
+    <svg class="footer-ridge" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,60 L0,44 L40,38 L70,22 L95,34 L130,12 L160,30 L190,24 L225,40 L260,18 L290,6 L320,26 L350,20 L385,36 L420,16 L450,28 L480,22 L515,38 L550,26 L580,34 L600,30 L600,60 Z"/>
+    </svg>
+    <p>&copy; 2026 Alexander Darlington<span class="credit">K2 terrain: AWS Terrain Tiles (Mapzen/Tilezen, SRTM)</span></p>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=32"></script>
+  <script type="module" src="js/terrain.js?v=32"></script>
 </body>
 </html>
