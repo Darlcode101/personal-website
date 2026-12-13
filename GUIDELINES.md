@@ -29,8 +29,8 @@ personal-website/
   assets/
     terrain/          # generated: k2-height.png (+ .json), k2-shade.jpg (baked light), k2-flow.png (glacier flow)
     topo.svg          # Matterhorn-style contour lines behind Projects (generated)
-    logos/            # organisation logos for Experience: BNY (Wikimedia Commons), Swiss Armed
-                      # Forces 2023 shield (cropped from Wikimedia's Swiss_army_logo_2023_claim_de.svg),
+    logos/            # organisation logos for Experience: Swiss Armed Forces 2023 shield
+                      # (cropped from Wikimedia's Swiss_army_logo_2023_claim_de.svg),
                       # Lancaster shield (lancaster.ac.uk), Ghosal lion (ghosal.fund)
     images/
       about.jpg        # portrait in About
