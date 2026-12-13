@@ -69,7 +69,7 @@ Daytime golden hour in the Karakoram, rendered from real elevation data: the ope
 
 - Mountain scene (name, one-line tagline)
 - 01 About (portrait + a short bullet list)
-- 02 Experience (LinkedIn-style timeline drawn as a route up K2's Abruzzi Spur: each role is a camp with its real altitude, newest/highest first, the incoming role at the summit; durations are computed in `main.js` from `data-start`/`data-end`. On wide screens a pinned K2 profile shows the route, and a marker moves to the camp being read. Each `.camp` needs a `data-camp` matching a camp in the profile)
+- 02 Experience (LinkedIn-style timeline drawn as a route up K2's Abruzzi Spur: each role is one of the route's real stops, newest/highest first: base camp (5,000 m) and Camps I–IV (6,050, 6,700, 7,200 and 7,600 m); the summit (8,611 m) is the goal on the profile, not a role, and camps not yet reached (`.is-ahead`) get a dashed rope. Set `REACHED` in `gen_profile.py` to the highest occupied camp; durations are computed in `main.js` from `data-start`/`data-end`. On wide screens a pinned K2 profile shows the route, and a marker moves to the camp being read. Each `.camp` needs a `data-camp` matching a camp in the profile)
 - 03 Projects (numbered list: title, meta line, description, GitHub link or "Code private")
 - 04 Hobbies (photos only, no captions)
 - 05 Skills (grouped list) and 06 Hackathons (side by side, same list style)

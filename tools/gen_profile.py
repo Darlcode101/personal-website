@@ -59,26 +59,27 @@ def y_of(alt):
 ridge = [(x, y_of(a)) for x, a in zip(xs, sky)]
 peak = int(np.argmax(sky))
 
-# The route climbs the right-hand side: camps I and II sit where the ridge
-# first drops to their altitude going right from the summit, base camp on
-# the glacier at the foot of the spur, and the approach walks in from the
-# right edge along the glacier.
+# The Abruzzi Spur climbs the right-hand side. Its four camps sit where the
+# ridge first drops to their usual altitude going right from the summit, and
+# base camp is on the glacier at the foot of the spur; the route walks in
+# from the right edge. The summit has no role yet: it's the goal.
 CAMPS = [
     ("summit", "Summit", SUMMIT),
+    ("c4", "C4", 7600),
+    ("c3", "C3", 7200),
     ("c2", "C2", 6700),
     ("c1", "C1", 6050),
     ("bc", "BC", None),
-    ("approach", "", None),
 ]
+REACHED = "c3"  # highest camp occupied now; above it the route is dashed
 idx = {"summit": peak}
-for key, _, alt in CAMPS[1:3]:
+for key, _, alt in CAMPS[1:5]:
     i = peak
     while i < len(sky) - 1 and sky[i] > alt:
         i += 1
     idx[key] = i
 right = sky[idx["c1"]:]
 idx["bc"] = idx["c1"] + int(np.argmax(right <= right.min() + 60))  # first reach the glacier
-idx["approach"] = len(sky) - 1
 points = {k: ridge[i] for k, i in idx.items()}
 
 
@@ -86,10 +87,9 @@ def pts(seq):
     return " ".join(f"{x:.1f},{y:.1f}" for x, y in seq)
 
 
-# from the approach up the real ridge to the summit; above camp II is still
-# to climb
-climbed = ridge[idx["c2"]:][::-1]
-ahead = ridge[peak:idx["c2"] + 1][::-1]
+# from the walk-in up the real ridge to the summit
+climbed = ridge[idx[REACHED]:][::-1]
+ahead = ridge[peak:idx[REACHED] + 1][::-1]
 
 out = [f'<svg class="k2-profile" viewBox="0 0 {W} {H}" aria-hidden="true">']
 out.append('  <defs><linearGradient id="k2-fill" x1="0" y1="0" x2="0" y2="1">'

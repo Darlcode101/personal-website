@@ -503,7 +503,7 @@ main .about::before {
 }
 
 /* not climbed yet */
-.is-summit .camp-line {
+.is-ahead .camp-line {
   border-left-style: dashed;
   border-left-color: rgba(233, 169, 91, 0.35);
 }
@@ -516,11 +516,11 @@ main .about::before {
   background: linear-gradient(rgba(233, 169, 91, 0.6), transparent);
 }
 
-.is-summit .camp-mark svg {
+.is-ahead .camp-mark svg {
   stroke-dasharray: 3 3;
 }
 
-.is-summit .camp-mark svg path {
+.is-ahead .camp-mark svg path {
   stroke-dasharray: none;
 }
 
@@ -609,7 +609,7 @@ main .about::before {
   font-size: clamp(1.6rem, 2.8vw, 2.1rem);
 }
 
-.is-summit h3 {
+.is-ahead h3 {
   font-style: italic;
 }
 
@@ -617,7 +617,7 @@ main .about::before {
   margin: 0.5rem 0 0;
 }
 
-.is-summit .camp-org {
+.is-ahead .camp-org {
   color: var(--ink-dim);
 }
 
